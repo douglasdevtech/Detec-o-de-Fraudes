@@ -1,4 +1,4 @@
-![Capa do Projeto]()
+![Capa do Projeto](blog-image.jfif)
 
 # ⚡ Análise e Previsão do Consumo de Energia Elétrica
 Credit Card Fraud Detection | Machine Learning
