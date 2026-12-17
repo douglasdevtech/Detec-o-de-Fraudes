@@ -1,3 +1,6 @@
+![Capa do Projeto]()
+
+# ⚡ Análise e Previsão do Consumo de Energia Elétrica
 Credit Card Fraud Detection | Machine Learning
 📌 Sobre o Projeto
 Projeto de Ciência de Dados e Machine Learning desenvolvido com o objetivo de identificar possíveis fraudes em transações financeiras realizadas com cartões de crédito.
